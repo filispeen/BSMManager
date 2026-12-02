@@ -3,6 +3,10 @@
 Electron wrapper for BeatSaver that downloads maps and playlists directly into
 your Beat Saber CustomLevels folder.
 
+<img width="1360" height="835" alt="image" src="https://github.com/user-attachments/assets/01433ee4-7ea0-4e15-9201-78db64e99791" />
+<img width="1384" height="868" alt="image" src="https://github.com/user-attachments/assets/2480548b-8ed4-4150-89cb-dc04c7d33ab7" />
+
+
 ## Features
 
 - Prompts for the Beat Saber root folder on first launch and saves it to config
